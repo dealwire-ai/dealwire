@@ -37,7 +37,7 @@ const FOUNDERS: Founder[] = [
   {
     name: "Noah Weinstein",
     role: "Co-Founder",
-    bio: "Applied AI at Pace, where he leads deployments into the largest insurers to automate critical operations with AI agents. Computer Science at Northeastern. Co-founded and sold frontstep.ai.",
+    bio: "Applied AI at Pace (backed by Thrive and Sequoia Capital), where he leads deployments into the largest insurers to automate critical operations with AI agents. Computer Science at Northeastern. Co-founded and sold frontstep.ai.",
     linkedin: "https://www.linkedin.com/in/noahweinstein/",
     email: "noah@dealwire.ai",
     headshot: "/headshots/noah.webp",
